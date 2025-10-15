@@ -1,4 +1,4 @@
-# Installation
+# Basic Installation
 Below, the process of installing from scratch is documented. These steps must be completed to use the utilities from this repository.
 
 The _Advanced Installation_ is optional.  It allows for issuing the commands in a shorthand notation, but its installation is a little more complex.
@@ -18,3 +18,6 @@ Below, we will refer to the Python installation directory as `<pythondir>`.
 <pythondir>\Python311
 <pythondir>\Python312
 ```
+
+# Install the Utilities
+- Clone this repository to the desired location.
