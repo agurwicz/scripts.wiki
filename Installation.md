@@ -6,9 +6,10 @@ The _Advanced Installation_ is optional.  It allows for issuing the commands in 
 ## Install _Python_
 Go to [python.org](https://www.python.org/) and download and run the installers for the Python versions you require.
 
+Note the directory that _Python_ was installed to.  We will refer to this directory as `<pythondir>` in the documentation below.
+
 ## Setup the Directory Structure
-Below, we will refer to the Python installation directory as `<pythondir>`.
-1. Locate your Python folder.  By default, it is located in:
+1. Locate your _Python_ folder.  By default, it is located in:
     - [_Windows_] `%localappdata%\Programs\Python`
     - [_macOS_] `to_be_completed`
 1. Inside, you will have one or more _Python_ versions installed (the exact _Python_ versions will depend on the ones you have installed from [python.org](https://www.python.org/)).  Also, add an `envs` directory (if it does not exist). You should have something similar to:
@@ -19,5 +20,28 @@ Below, we will refer to the Python installation directory as `<pythondir>`.
 <pythondir>\Python312
 ```
 
-# Install the Utilities
+## Install the Utilities
 - Clone this repository to the desired location.
+- Copy the [`variables.xml.template`](src/variables.xml.template) and rename it to `variables.xml`.
+
+> [!IMPORTANT]
+> Variables in `variables.xml` need to be defined before use. Be sure to complete the instructions in [Configure the Variables](#configure-the-ariables)
+
+## Configure the Variables
+
+| Variable                     | Purpose                                                                       |
+|------------------------------|-------------------------------------------------------------------------------|
+| `python_environments_path`   | The directory where the environments are installed. This is the `<pythondir>\envs` directory.
+| `python_versions_path`       | The location _Python_ was installed to (`<pythondir>`). This is the same directory that contains the separate versions of _Python_ (_Python311_, _Python312_, et cetera).
+
+
+`<pythondir>`
+
+```xml
+<variables
+    python_environments_path="C:\Users\<user>\AppData\Local\Programs\Python\envs\"
+    python_versions_path="C:\Users\<user>\AppData\Local\Programs\Python\"
+    vscode_path="C:\Users\<user>\AppData\Local\Programs\Microsoft VS Code\Code.exe"
+    pycharm_path=""
+/>
+```
