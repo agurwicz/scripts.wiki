@@ -28,15 +28,17 @@ Note the directory that _Python_ was installed to.  We will refer to this direct
 > Variables in `variables.xml` need to be defined before use. Be sure to complete the instructions in [Configure the Variables](#configure-the-ariables)
 
 ## Configure the Variables
+To function, the `variables.xml` file must be configured for your system.  It is an XML file that can be edited in any text editor.  Below, the variables in the file are described.
 
 | Variable                     | Purpose                                                                       |
 |------------------------------|-------------------------------------------------------------------------------|
 | `python_environments_path`   | The directory where the environments are installed. This is the `<pythondir>\envs` directory.
 | `python_versions_path`       | The location _Python_ was installed to (`<pythondir>`). This is the same directory that contains the separate versions of _Python_ (_Python311_, _Python312_, et cetera).
+| `vscode_path`                | The location to the _Visual Studio Code_ executable.  Optional.
+| `pycharm_path`               | The location to the _PyCharm_ executable.  Optional.
 
 
-`<pythondir>`
-
+Below is an example.
 ```xml
 <variables
     python_environments_path="C:\Users\<user>\AppData\Local\Programs\Python\envs\"
