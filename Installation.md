@@ -22,10 +22,10 @@ Note the directory that _Python_ was installed to.  We will refer to this direct
 
 ## Install the Utilities
 - Clone this repository to the desired location.
-- Copy the [`variables.xml.template`](src/variables.xml.template) and rename it to `variables.xml`.
+- Copy the [`variables.xml.template`](../blob/main/src/variables.xml.template) and rename it to `variables.xml`.
 
 > [!IMPORTANT]
-> Variables in `variables.xml` need to be defined before use. Be sure to complete the instructions in [Configure the Variables](#configure-the-ariables)
+> Variables in `variables.xml` need to be defined before use. Be sure to complete the instructions in [Configure the Variables](#configure-the-variables)
 
 ## Configure the Variables
 To function, the `variables.xml` file must be configured for your system.  It is an XML file that can be edited in any text editor.  Below, the variables in the file are described.
@@ -50,6 +50,8 @@ Below is an example.
 
 # Advanced Installation
 The intention of the advanced installation is to minimize the command overhead to run the utilities.
+
+Be sure to complete the [Basic Installation](#basic-installation) first.
 
 ## Path
 Add the [`src`](src) directory to `$PATH` environmental variable for access from anywhere.
