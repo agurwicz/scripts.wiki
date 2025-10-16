@@ -54,7 +54,7 @@ The intention of the advanced installation is to minimize the command overhead t
 Be sure to complete the [Basic Installation](#basic-installation) first.
 
 ## Path
-Add the [`src`](src) directory to `$PATH` environmental variable for access from anywhere.
+Add the [`src`](../blob/main/src) directory to `$PATH` environmental variable for access from anywhere.
 
 ## macOS/Linux
 
@@ -77,7 +77,7 @@ for script_path in "<scripts_path>"/*; do
 done
 unset script_path file_name run_command
 ```
-Where `<scripts_path>` is the location of [`src`](src).
+Where `<scripts_path>` is the location of [`src`](../blob/main/src).
 
 ## Windows
 
