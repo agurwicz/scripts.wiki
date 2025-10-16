@@ -10,8 +10,8 @@ Note the directory that _Python_ was installed to.  We will refer to this direct
 
 ## Setup the Directory Structure
 1. Locate your _Python_ folder.  By default, it is located in:
-    - [_Windows_] `%localappdata%\Programs\Python`
     - [_macOS_] `to_be_completed`
+    - [_Windows_] `%localappdata%\Programs\Python`
 1. Inside, you will have one or more _Python_ versions installed (the exact _Python_ versions will depend on the ones you have installed from [python.org](https://www.python.org/)).  Also, add an `envs` directory (if it does not exist). You should have something similar to:
 ```
 <pythondir>\envs
@@ -47,3 +47,47 @@ Below is an example.
     pycharm_path=""
 />
 ```
+
+# Advanced Installation
+The intention of the advanced installation is to minimize the command overhead to run the utilities.
+
+## Path
+Add the [`src`](src) directory to `$PATH` environmental variable for access from anywhere.
+
+## macOS/Linux
+
+The shebang `#!/usr/bin/env python3` allows running with `<script>.py` instead of `python <script>.py`. 
+
+To run only with `<script>`, without the extension, a solution is to create functions mapping each command to a script call.
+For example, add the following to `.bashrc` or equivalent:
+```bash
+# Obtained from https://github.com/agurwicz/scripts.
+for script_path in "<scripts_path>"/*; do
+    if [[ -f "$script_path" && ! "$script_path" == _* ]]; then
+        file_name="${script_path##*/}"
+        if [[ "$script_path" == *.py  ]]; then
+            run_command="/usr/bin/env python3"            
+        elif [[ "$script_path" == *.sh  ]]; then
+            run_command="source"  # Only bash script is `activateenv`, which requires source.
+        fi
+        eval "${file_name%.*}() { "$run_command" "$script_path" \${@} }"
+    fi
+done
+unset script_path file_name run_command
+```
+Where `<scripts_path>` is the location of [`src`](src).
+
+## Windows
+
+We make use of Windows' file associations to run with `<script>.py` instead of `python <script>.py`. 
+It usually suffices to right-click on a Python file and choose a Python interpreter to always open with.
+
+If this doesn't work or leads to errors, a solution is to run the following (or some of the commands) under an elevated command prompt:
+```bat
+reg delete "HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\FileExts\.py\UserChoice" /f
+reg add "HKEY_CLASSES_ROOT\Applications\python.exe\shell\open\command" /f /d "\"<python_path>\" \"%1\" %*"
+assoc .py=Python.File && ftype Python.File="<python_path>" "%1" %*
+```
+Where `<python_path>` is the path to a Python interpreter.
+
+To run only with `<script>`, without the extension, add `.PY` to the `PATHEXT` environment variable.
