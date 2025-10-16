@@ -1,8 +1,8 @@
 # List of Scripts
 Below are the available scripts and a short description.
 
-| Script                                             | Purpose                                                                       |
-|----------------------------------------------------|-------------------------------------------------------------------------------|
+| Script                                                          | Purpose                                                                       |
+|-----------------------------------------------------------------|-------------------------------------------------------------------------------|
 | [`createenv`](../blob/main/src/createenv.py)                    | Creates Python environment.                                                   | 
 | [`activateenv`](../blob/main/src/activateenv.py)                | Activates Python environment.                                                 |
 | [`deleteenv`](../blob/main/src/deleteenv.py)                    | Deletes Python environment.                                                   |
