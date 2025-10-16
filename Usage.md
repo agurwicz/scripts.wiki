@@ -23,4 +23,5 @@ Each script contains a *help* option that explains its usage. Run it with:
 ```bash
 <script> {-h | --help}
 ```
-
+> [!NOTE]
+> The examples in this documentation will be given using the syntax under the [Basic Installation](#for-the-basic-installation).  It is assumed an advanced user can convert the examples.
