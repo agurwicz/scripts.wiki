@@ -1,5 +1,5 @@
 # Basic Installation
-Below, the process of installing from scratch is documented. These steps must be completed to use the utilities from this repository.
+Below, the process of installing from scratch is documented. These steps must be completed to use the scripts from this repository.
 
 The _Advanced Installation_ is optional.  It allows for issuing the commands in a shorthand notation, but its installation is a little more complex.
 
@@ -20,7 +20,7 @@ Note the directory that _Python_ was installed to.  We will refer to this direct
 <pythondir>\Python312
 ```
 
-## Install the Utilities
+## Install the Scripts
 - Clone this repository to the desired location.
 - Copy the [`variables.xml.template`](../blob/main/src/variables.xml.template) and rename it to `variables.xml`.
 
@@ -49,7 +49,7 @@ Below is an example.
 ```
 
 # Advanced Installation
-The intention of the advanced installation is to minimize the command overhead to run the utilities.
+The intention of the advanced installation is to minimize the command overhead to run the scripts.
 
 Be sure to complete the [Basic Installation](#basic-installation) first.
 
