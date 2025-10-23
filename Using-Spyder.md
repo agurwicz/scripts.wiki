@@ -19,7 +19,7 @@ python activateenv.py <environment_name>
 2. Install any other requirements into your environment.
 3. Install _Spyder_ into the environment using the command below.
 ```bash
-python installpackages.py spyder
+python installpackages.py <environment_name> spyder
 ```
 or
 ```bash
