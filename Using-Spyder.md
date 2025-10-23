@@ -33,7 +33,7 @@ python startspyder.py <environment_name>
 ```
 
 # Using Short Cuts to Start _Spyder_
-To create a _Windows_ short cut to start _Spyder_ for different environments, use the following in the _Target_ text box:
+To create a _Windows_ shortcut to start _Spyder_ for different environments, create a shortcut and use the following in the _Target_ text box:
 ```bash
 C:\Windows\System32\cmd.exe /c start "" C:<scripts_path>\startspyder.py <environment_name>
 ```
