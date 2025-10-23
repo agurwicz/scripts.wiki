@@ -4,7 +4,7 @@ There are competing philosophies or approaches to installing and running _Spyder
 - Install standalone versions of _Spyder_ for each environment.
 
 The first approach requires less hard drive space and means a consistent user experience across all environments. The second version requires more hard drive space but offers several advantages.
-- The `PYTHONPATH` manager is separate for each environment. This allows adding paths to source code repositories for development work in some environments.  Other environments can omit the additional paths and install releases or release candidates in their own environment.
+- The `PYTHONPATH` manager is separate for each environment. This allows adding paths to source code repositories for development work in some environments.  Other environments can omit the additional paths and install releases or release candidates for testing and production work.
 - _Spyder_ can be directly launched from the environment. This means the _Python_ interpreter does not need to be set and makes switching environments easier.
 - Different versions of _Spyder_ can be installed in different environments.
 
