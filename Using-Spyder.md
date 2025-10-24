@@ -21,7 +21,7 @@ python activateenv.py <environment_name>
 ```bash
 python installpackages.py -e <environment_name> -a spyder
 ```
-or
+or activate the environment to install _Spyder_ into and then use `pip`.
 ```bash
 pip install spyder
 ```
