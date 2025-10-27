@@ -48,6 +48,9 @@ Below is an example.
 />
 ```
 
+## Path
+Add the directory of a _Python_ interpreter (exe) to the $PATH environmental variable.
+
 # Advanced Installation
 The intention of the advanced installation is to minimize the command overhead to run the scripts.
 
