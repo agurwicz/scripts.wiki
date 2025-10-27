@@ -6,18 +6,18 @@ The _Advanced Installation_ is optional.  It allows for issuing the commands in 
 ## Install _Python_
 Go to [python.org](https://www.python.org/) and download and run the installers for the Python versions you require.
 
-Note the directory that _Python_ was installed to.  We will refer to this directory as `<pythondir>` in the documentation below.
+Note the directory that _Python_ was installed to.  We will refer to this directory as `<python_dir>` in the documentation below.
 
 ## Setup the Directory Structure
 1. Locate your _Python_ folder.  By default, it is located in:
     - [_macOS_] `to_be_completed`
     - [_Windows_] `%localappdata%\Programs\Python`
 1. Inside, you will have one or more _Python_ versions installed (the exact _Python_ versions will depend on the ones you have installed from [python.org](https://www.python.org/)).  Also, add an `envs` directory (if it does not exist). You should have something similar to:
-```
-<pythondir>\envs
-<pythondir>\Python310
-<pythondir>\Python311
-<pythondir>\Python312
+```bash
+<python_dir>\envs
+<python_dir>\Python310
+<python_dir>\Python311
+<python_dir>\Python312
 ```
 
 ## Install the Scripts
@@ -33,7 +33,7 @@ To function, the `variables.xml` file must be configured for your system.  It is
 | Variable                     | Purpose                                                                       |
 |------------------------------|-------------------------------------------------------------------------------|
 | `python_environments_path`   | The directory where the environments are installed. This is the `<pythondir>\envs` directory.
-| `python_versions_path`       | The location _Python_ was installed to (`<pythondir>`). This is the same directory that contains the separate versions of _Python_ (_Python311_, _Python312_, et cetera).
+| `python_versions_path`       | This is the directory that contains the separate versions of _Python_ (_Python311_, _Python312_, et cetera). Typically, this is the location where _Python_ was installed (`<python_dir>`).
 | `vscode_path`                | The location to the _Visual Studio Code_ executable.  Optional.
 | `pycharm_path`               | The location to the _PyCharm_ executable.  Optional.
 
@@ -49,7 +49,10 @@ Below is an example.
 ```
 
 ## Path
-Add the directory of a _Python_ interpreter (exe) to the $PATH environmental variable.
+Add the directory of a _Python_ interpreter (`<python_path>') to the $PATH environmental variable.  For example:
+```base
+<python_dir>\Python312\
+```
 
 # Advanced Installation
 The intention of the advanced installation is to minimize the command overhead to run the scripts.
