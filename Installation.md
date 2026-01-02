@@ -12,7 +12,8 @@ Note the directory that _Python_ was installed to.  We will refer to this direct
 1. Locate your _Python_ folder.  By default, it is located in:
     - [_macOS_] `to_be_completed`
     - [_Windows_] `%localappdata%\Programs\Python`
-1. Inside, you will have one or more _Python_ versions installed (the exact _Python_ versions will depend on the ones you have installed from [python.org](https://www.python.org/)).  Also, add an `envs` directory (if it does not exist). You should have something similar to:
+1. Inside, you will have one or more _Python_ versions installed (the exact _Python_ versions will depend on the ones you have installed from [python.org](https://www.python.org/)).
+1. Add an `envs` directory (if it does not exist). You should have something similar to:
 ```bash
 <python_dir>\envs
 <python_dir>\Python310
