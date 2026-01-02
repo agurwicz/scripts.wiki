@@ -102,5 +102,13 @@ assoc .py=Python.File && ftype Python.File="<python_path>" "%1" %*
 ```
 Where `<python_path>` is the path to a Python interpreter (see [Python Path](#python-path)).
 
+Please note:
+- It may be necessary to log out and log back in.
+- Restarting the command window is required.
+
 ### Remove File Extension Requirement
 To run only with `<script>`, without the extension, add `.PY` to the `PATHEXT` environment variable.
+
+Please note:
+- It may be necessary to log out and log back in.
+- Restarting the command window is required.
