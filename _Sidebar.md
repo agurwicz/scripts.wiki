@@ -1,12 +1,13 @@
 #### [Home](Home)
-#### 📁 Installation
+#### Installation
 * [Getting Started](Getting-Started-with-Installation)
 * [Basic Script Installation](Basic-Script-Installation)
 * [Advanced Script Installation](Advanced-Script-Installation)
 * [Spyder Installation](Spyder-Installation)
 
-#### 📁 Getting Started
+#### Getting Started
 * [List of Scripts](List-of-Scripts)
 * [Usage](Usage)
 
-#### [Creating New Scripts](Creating-New-Scripts)
+#### Advanced
+* [Creating New Scripts](Creating-New-Scripts)
