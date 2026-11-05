@@ -1,6 +1,6 @@
 #### [Home](Home)
 #### 📁 Installation
-* [Installation](Installation)
+* [Getting-Started](Getting-Started-with-Installation)
 * [Basic Script Installation](Basic-Script-Installation)
 * [Advanced Script Installation](Advanced-Script-Installation)
 * [Spyder Installation](Spyder-Installation)
