@@ -38,7 +38,7 @@ It usually suffices to right-click on a Python file and choose a Python interpre
 If this doesn't work or leads to errors, a solution is to run the following (or some of the commands) under an elevated command prompt:
 ```bat
 reg delete "HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\FileExts\.py\UserChoice" /f
-reg add "HKEY_CLASSES_ROOT\Applications\python.exe\shell\open\command" /f /d "\"<python_path>\python.exe" \"%1\" %*"
+reg add "HKEY_CLASSES_ROOT\Applications\python.exe\shell\open\command" /ve /t REG_SZ /f /d "\"<python_path>\python.exe\" \"%1\" %*"
 assoc .py=Python.File && ftype Python.File="<python_path>" "%1" %*
 ```
 Where `<python_path>` is the path to a Python interpreter (see [Python Path](#python-path)).
