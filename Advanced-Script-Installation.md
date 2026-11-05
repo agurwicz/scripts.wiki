@@ -1,12 +1,12 @@
-# Advanced Installation
+# Introduction
 The intention of the advanced installation is to minimize the command overhead to run the scripts.
 
 Be sure to complete the [Basic Installation](#basic-installation) first.
 
-## Source Path
+# Source Path
 Add the [`src`](../blob/main/src) directory to `$PATH` environmental variable for access from anywhere.
 
-## macOS/Linux
+# macOS/Linux
 
 The shebang `#!/usr/bin/env python3` allows running with `<script>.py` instead of `python <script>.py`. 
 
@@ -29,8 +29,8 @@ unset script_path file_name run_command
 ```
 Where `<scripts_path>` is the location of [`src`](../blob/main/src).
 
-## Windows
-### Call Without Using `python`
+# Windows
+## Call Without Using `python`
 
 We make use of Windows' file associations to run with `<script>.py` instead of `python <script>.py`. 
 It usually suffices to right-click on a Python file and choose a Python interpreter to always open with.
@@ -47,7 +47,7 @@ Please note:
 - It may be necessary to log out and log back in.
 - Restarting the command window is required.
 
-### Remove File Extension Requirement
+## Remove File Extension Requirement
 To run only with `<script>`, without the extension, add `.PY` to the `PATHEXT` environment variable.
 
 Please note:
