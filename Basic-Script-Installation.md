@@ -1,5 +1,4 @@
-# Basic Installation
-## Setup the Directory Structure
+# Setup the Directory Structure
 1. Locate your _Python_ folder.  By default, it is located in:
     - [_macOS_] `to_be_completed`
     - [_Windows_] `%localappdata%\Programs\Python`
@@ -14,7 +13,7 @@ You should have something similar to:
 <python_dir>\Python312
 ```
 
-## Install the Scripts
+# Install the Scripts
 - Clone this repository to the desired location.
 - Copy the [`variables.xml.template`](../blob/main/src/variables.xml.template) and rename it to `variables.xml`.
 
@@ -42,7 +41,7 @@ Below is an example.
 />
 ```
 
-## Python Path
+# Python Path
 Add the directory of a _Python_ interpreter to the $PATH environmental variable.  For example:
 ```base
 <python_dir>\Python312\
