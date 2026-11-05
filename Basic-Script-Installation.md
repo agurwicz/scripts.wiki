@@ -42,7 +42,16 @@ Below is an example.
 ```
 
 # Python Path
-Add the directory of a _Python_ interpreter to the $PATH environmental variable.  For example:
+Add the directory of a _Python_ interpreter to the $PATH environmental variable. Some examples are shown below.
+
+## Example 1
+A specific _Python_ version installation folder.
 ```base
-<python_dir>\Python312\
+<python_dir>\Python312
+```
+## Example 2
+The `bin` folder that contains the _Python_ executables.
+A specific _Python_ version installation folder.
+```base
+<python_dir>\bin
 ```
