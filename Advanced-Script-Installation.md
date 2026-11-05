@@ -1,7 +1,7 @@
 # Introduction
 The intention of the advanced installation is to minimize the command overhead to run the scripts.
 
-Be sure to complete the [Basic Installation](#basic-installation) first.
+Be sure to complete the [Basic Installation](Basic-Script-Installation) first.
 
 # Source Path
 Add the [`src`](../blob/main/src) directory to `$PATH` environmental variable for access from anywhere.
